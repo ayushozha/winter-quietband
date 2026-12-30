@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Quietband</title>
+<link rel="stylesheet" href="style.css">
+<script type="module" src="app.mjs"></script>
+</head>
+<body>
+<header class="split"><h2>∿ Quietband</h2><button id="download">Export spectrum ↓</button></header>
+<main><section class="split"><h1>Find the peak.</h1><small>SYNTHETIC SIGNAL / 250 HZ</small></section>
+<div class="work"><article><div class="split"><b>Relative power</b><small>1 – 36 HZ</small></div><div id="plot"></div></article>
+<aside><small>POWER IN RANGE</small><h2 id="pct"></h2>
+<label>Signal frequency <output></output><input id="freq" type="range" min="6" max="29" value="10"></label>
+<label>Analysis band<select id="range"><option value="8 12">8–12 Hz</option><option value="13 30">13–30 Hz</option><option value="8 30">8–30 Hz</option></select></label></aside></div></main>
+<footer>The graph shows a synthetic example. It cannot predict a real person’s intentions.</footer>
+</body></html>

@@ -1,0 +1,7 @@
+{
+  "name": "Quietband",
+  "pitch": "Inspect spectral power in a single recording and train a separate movement classifier for each participant.",
+  "event": "Low Cost Motor Imagery Decoding for Rehab (Single Subject)",
+  "eventUrl": "https://www.kaggle.com/competitions/low-cost-motor-imagery-decoding-for-rehab",
+  "film": true
+}

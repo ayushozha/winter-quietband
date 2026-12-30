@@ -1,0 +1,37 @@
+@font-face{font-family:Athlete;src:url(assets/barlow-condensed-latin-800-normal.woff2);font-weight:800;font-display:swap}
+@font-face{font-family:Inter;src:url(assets/inter-latin-wght-normal.woff2);font-weight:100 900;font-display:swap}
+@font-face{font-family:Mono;src:url(assets/ibm-plex-mono-latin-500-normal.woff2);font-weight:500;font-display:swap}
+:root{--paper:#eef3fe;--ink:#14284e;--hi:#1c47b4;--line:#abb9d5;--on:white}
+*{box-sizing:border-box}
+body{margin:0;color:var(--ink);background:var(--paper);font:500 16px/1.5 Inter,system-ui,sans-serif}
+h1,h2,h3,p{margin:0}
+h1,h2,h3{line-height:1.04;letter-spacing:-.052em}
+button,input,textarea,select{font:inherit;color:inherit;background:transparent;border:1px solid var(--line);border-radius:8px;min-width:0;max-width:100%;padding:10px 14px}
+button{cursor:pointer;font-weight:680}
+button:hover{box-shadow:inset 0 0 0 2px currentColor}
+button.primary{background:var(--hi);color:var(--on);border-color:transparent}
+button:disabled{opacity:.5;cursor:default}
+:focus-visible{outline:3px solid #5085ee;outline-offset:3px}
+textarea{resize:vertical;width:100%}
+small,.mono{font:500 13px/1.45 Mono,monospace;letter-spacing:.045em}
+.flex{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+.split{display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap}
+main,header,footer{width:min(1320px,90%);margin:auto}
+main>*{min-width:0}
+header{padding:26px 0;border-bottom:1px solid var(--line)}
+footer{margin-top:38px;padding:22px 0;border-top:1px solid var(--line);font-size:14px}
+svg{max-width:100%;display:block}
+[hidden]{display:none!important}
+@media(max-width:750px){body{font-size:15px}header{padding:16px 0}button,input{font-size:14px;padding:10px}.mono,small{font-size:12px}footer{margin-top:20px}}
+h1{font-size:clamp(44px,6vw,94px)}
+section{margin:52px 0 38px}
+.work{display:grid;grid-template-columns:1.8fr 1fr;gap:20px}
+article,aside{border-radius:22px;padding:34px;background:white;min-width:0}
+aside{background:var(--hi);color:white}
+#pct{font-size:clamp(55px,6vw,86px);margin:18px 0 56px}
+#plot{margin-top:25px}
+label,input,select{display:block;width:100%}
+label{margin:24px 0}select{color:var(--ink);background:white;margin-top:8px}
+input{padding:0;margin:12px 0;accent-color:#ffe1a9}
+output{float:right}
+@media(max-width:760px){section{margin:20px 0}.work{display:block}article,aside{padding:18px}aside{margin-top:14px}#pct{margin:4px 0 12px}label{margin:14px 0}}
