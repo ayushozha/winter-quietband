@@ -1,0 +1,17 @@
+{
+  "name": "winter-quietband",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Inspect spectral power in a single recording and train a separate movement classifier for each participant.",
+  "homepage": "https://winterlabs.srv1165436.hstgr.cloud/quietband/",
+  "scripts": {
+    "build": "node tools/build.mjs",
+    "test": "node --test projects/quietband/engine.test.mjs",
+    "start": "python -m http.server 8090 --bind 127.0.0.1 --directory dist",
+    "e2e": "python test/flows.py quietband"
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}
